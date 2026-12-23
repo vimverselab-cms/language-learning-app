@@ -1,0 +1,346 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Kothapath",
+  "link2": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "My path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Tutors",
+    "href": "/#tutors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link8": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Book a session",
+  "text4": "Ask for a time. The school replies on WhatsApp to confirm the slot, the tutor and the price.",
+  "text5": "You started a booking before.",
+  "text6": "Continue it",
+  "text7": "Start fresh",
+  "text8": "1",
+  "text9": "What would you like?",
+  "text10": "Trial session",
+  "text11": "Meet a tutor and check your level",
+  "text12": "Single session",
+  "text13": "One to one, on any topic",
+  "text14": "4-session pack",
+  "text15": "Same tutor each time",
+  "text16": "Full course",
+  "text17": "Join the next batch",
+  "text18": "Course",
+  "text19": "Choose a course",
+  "text20": "Where",
+  "text21": "Online (Google Meet)",
+  "text22": "On campus, Dhanmondi",
+  "text23": "Your level",
+  "text24": "Not sure",
+  "text25": "2",
+  "text26": "Tutor and time",
+  "text27": "Shown availability is a demo snapshot. The school confirms the real slot.",
+  "text28": "3",
+  "text29": "About the student",
+  "text30": "Name",
+  "text31": "Mobile number",
+  "text32": "For a child, use a parent's number.",
+  "text33": "Email (optional)",
+  "text34": "District",
+  "text35": "Choose a district",
+  "text36": "Area (optional)",
+  "text37": "Preferred course start (optional)",
+  "text38": "What do you want to be able to do? (optional)",
+  "text39": "Tutor preference (optional)",
+  "text40": "No preference",
+  "text41": "Female tutor",
+  "text42": "Male tutor",
+  "text43": "4",
+  "text44": "Check and send",
+  "text45": "You can cancel up to 12 hours before the session, and move it once for free.",
+  "text46": "I understand that the school confirms the slot on WhatsApp. It is not reserved yet.",
+  "text47": "Remember my contact details in this browser.",
+  "text48": "Send booking on WhatsApp",
+  "text49": "Nothing is charged here. Read about",
+  "link9": {
+    "text": "refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text50": "and",
+  "link10": {
+    "text": "privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text51": "Your session",
+  "text52": "Pay the school after it confirms.",
+  "text53": "Send booking",
+  "text54": "Try the 4-minute placement test",
+  "text55": "Your progress stays on this device.",
+  "link11": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text56": "Small language classes in Dhanmondi and online. Start anywhere, then take the next step.",
+  "text57": "Courses",
+  "link12": {
+    "text": "English",
+    "href": "/?language=english",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Bangla",
+    "href": "/?language=bangla",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Arabic",
+    "href": "/?language=arabic",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Korean",
+    "href": "/?language=korean",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "Japanese",
+    "href": "/?language=japanese",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Hindi",
+    "href": "/?language=hindi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "IELTS preparation",
+    "href": "/course?id=ielts-prep",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Kids' English",
+    "href": "/course?id=kids-english",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Learn",
+  "link20": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Lesson path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link22": {
+    "text": "Streak rules",
+    "href": "/#streak",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Help",
+  "link24": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Progress data",
+    "href": "/policy#progress",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Contact",
+  "link30": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Get directions",
+    "href": "https://www.openstreetmap.org/search?query=Dhanmondi%20Dhaka",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text61": "Cash",
+  "text62": "bKash",
+  "text63": "Nagad",
+  "text64": "Not affiliated with any exam board",
+  "text65": "Kothapath",
+  "link32": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "My path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Tutors",
+    "href": "/#tutors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text66": "Delete your progress?",
+  "text67": "This removes finished lessons, your streak and your test result from this browser. It cannot be undone.",
+  "text68": "Keep it",
+  "text69": "Delete my progress",
+  "text70": "Lesson",
+  "text71": "Not sure which level? Ask us"
+}

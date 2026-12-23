@@ -1,0 +1,10 @@
+{
+  "siteName": "Kothapath",
+  "titleTemplate": "%s · Kothapath",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Kothapath",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}

@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#5B4BE0",
+    "primaryContrast": "#FFFFFF",
+    "background": "#FBF7EE",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F1EADA",
+    "text": "#171A2B",
+    "muted": "#5C6078",
+    "border": "#E5DFD0"
+  },
+  "fonts": {
+    "heading": "'Gabarito', sans-serif",
+    "body": "'Inter', sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

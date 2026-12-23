@@ -1,0 +1,313 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Kothapath",
+  "link2": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "My path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Tutors",
+    "href": "/#tutors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link8": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Policies",
+  "text4": "Six short pages in plain words.",
+  "text5": "Privacy",
+  "text6": "Terms of service",
+  "text7": "Fees and refunds",
+  "text8": "Classes and cancellation",
+  "text9": "Progress data",
+  "text10": "Placement test",
+  "text11": "Privacy",
+  "text12": "This site has no server that stores your details. What you type in the booking form goes into a WhatsApp message, and you decide whether to send it.",
+  "text13": "Your draft, and your contact details if you tick the box, stay in this browser. When you send the message, WhatsApp and the school receive it. We use it to arrange classes and we do not sell it.",
+  "text14": "Terms of service",
+  "text15": "A booking is a request until the school replies. Prices, tutors, batch dates and free times on this site are samples and can change.",
+  "text16": "We do not promise fluency, an exam score or a visa result. This page is sample text for a theme, not legal advice.",
+  "text17": "Fees and refunds",
+  "text18": "Nothing is paid on this website. The school confirms the amount and the ways to pay on WhatsApp.",
+  "text19": "Single sessions and packs: sessions you have not used are refunded if you ask within the validity period.",
+  "text20": "Full courses: tell us in the first week and we refund the classes that are left.",
+  "text21": "If we cancel, you choose between a new date and a full refund.",
+  "text22": "Classes and cancellation",
+  "text23": "A session lasts 50 minutes.",
+  "text24": "Cancel or move it at least 12 hours before it starts. One move is free.",
+  "text25": "After that, or if you do not come, the session counts as used.",
+  "text26": "We wait 15 minutes for late students, and the session still ends on time.",
+  "text27": "A parent or guardian books for anyone under 18 and may sit in on the first class.",
+  "text28": "Progress data",
+  "text29": "Your test answers, finished lessons and streak are saved in the local storage of this browser. The school cannot see them.",
+  "text30": "They disappear if you clear your browser data, and they do not move to another device. You can delete them yourself with the button below.",
+  "text31": "Reset my progress",
+  "text32": "Placement test",
+  "text33": "The test is an internal guide with 12 questions about English. It helps you choose a first course.",
+  "text34": "It is not an official CEFR, IELTS or JLPT result, and you cannot use it as proof of level. We are not affiliated with any exam board. Exam names belong to their owners.",
+  "text35": "Try the 4-minute placement test",
+  "text36": "Your progress stays on this device.",
+  "link9": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text37": "Small language classes in Dhanmondi and online. Start anywhere, then take the next step.",
+  "text38": "Courses",
+  "link10": {
+    "text": "English",
+    "href": "/?language=english",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link11": {
+    "text": "Bangla",
+    "href": "/?language=bangla",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link12": {
+    "text": "Arabic",
+    "href": "/?language=arabic",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Korean",
+    "href": "/?language=korean",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link14": {
+    "text": "Japanese",
+    "href": "/?language=japanese",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link15": {
+    "text": "Hindi",
+    "href": "/?language=hindi",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link16": {
+    "text": "IELTS preparation",
+    "href": "/course?id=ielts-prep",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Kids' English",
+    "href": "/course?id=kids-english",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text39": "Learn",
+  "link18": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Lesson path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Streak rules",
+    "href": "/#streak",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text40": "Help",
+  "link22": {
+    "text": "Book a session",
+    "href": "/book",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Refunds",
+    "href": "/policy#refunds",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "Progress data",
+    "href": "/policy#progress",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text41": "Contact",
+  "link28": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Get directions",
+    "href": "https://www.openstreetmap.org/search?query=Dhanmondi%20Dhaka",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text42": "Cash",
+  "text43": "bKash",
+  "text44": "Nagad",
+  "text45": "Not affiliated with any exam board",
+  "text46": "Kothapath",
+  "link30": {
+    "text": "Courses",
+    "href": "/#courses",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Placement test",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link32": {
+    "text": "My path",
+    "href": "/path",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link33": {
+    "text": "Tutors",
+    "href": "/#tutors",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Pricing",
+    "href": "/#pricing",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "About",
+    "href": "/#about",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Find my level",
+    "href": "/placement",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text47": "Delete your progress?",
+  "text48": "This removes finished lessons, your streak and your test result from this browser. It cannot be undone.",
+  "text49": "Keep it",
+  "text50": "Delete my progress",
+  "text51": "Lesson",
+  "text52": "Not sure which level? Ask us"
+}

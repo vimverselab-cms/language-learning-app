@@ -1,0 +1,70 @@
+{
+  "title": "Kothapath — language school in Dhaka with a free placement test",
+  "description": "Language school in Dhanmondi, Dhaka. Take a free 12-question English placement test, follow a lesson path and book a tutor online or on campus.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/8297614/pexels-photo-8297614.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Kothapath — language school in Dhaka with a free placement test",
+    "description": "Language school in Dhanmondi, Dhaka. Take a free 12-question English placement test, follow a lesson path and book a tutor online or on campus.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Kothapath",
+    "description": "Language school in Dhanmondi, Dhaka. Take a free 12-question English placement test, follow a lesson path and book a tutor online or on campus.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Level 4, Road 7A, Dhanmondi",
+      "addressLocality": "Dhaka",
+      "addressCountry": "BD"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Language courses",
+      "itemListElement": [
+        {
+          "@type": "Course",
+          "name": "Spoken English",
+          "description": "Conversation course for A2 to B1 learners.",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Kothapath"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "IELTS Preparation",
+          "description": "Timed practice and written feedback for all four papers.",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Kothapath"
+          }
+        },
+        {
+          "@type": "Course",
+          "name": "Bangla for Newcomers",
+          "description": "Everyday Bangla for people new to Dhaka.",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Kothapath"
+          }
+        }
+      ]
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7EE\">"
+  ]
+}

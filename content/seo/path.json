@@ -1,0 +1,31 @@
+{
+  "title": "My lesson path — Kothapath",
+  "description": "Your lessons, daily streak and next step, saved in this browser with no account.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/8297614/pexels-photo-8297614.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "My lesson path — Kothapath",
+    "description": "Your lessons, daily streak and next step, saved in this browser with no account.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "My lesson path — Kothapath",
+    "description": "Your lessons, daily streak and next step, saved in this browser with no account."
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7EE\">"
+  ]
+}

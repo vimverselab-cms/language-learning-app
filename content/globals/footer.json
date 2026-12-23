@@ -1,0 +1,53 @@
+{
+  "text": "",
+  "columns": [
+    {
+      "title": "Pages",
+      "links": [
+        {
+          "text": "Book",
+          "href": "/book",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Course",
+          "href": "/course",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Home",
+          "href": "/",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Path",
+          "href": "/path",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Placement",
+          "href": "/placement",
+          "target": null,
+          "rel": null,
+          "title": null
+        },
+        {
+          "text": "Policy",
+          "href": "/policy",
+          "target": null,
+          "rel": null,
+          "title": null
+        }
+      ]
+    }
+  ],
+  "copyright": "© Kothapath"
+}
